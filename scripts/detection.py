@@ -6,6 +6,10 @@ from ultralytics import YOLO
 
 
 def detect_stop_signs(model, data_dir, save_dir, results_path):
+    '''
+    Detects stop signs and draws bboxes around them in images from data_dir, saves them in save_dir
+    and saves relevant information about the detections in a .json file specified at results_path
+    '''
 
     model = YOLO(model)
 
