@@ -14,6 +14,8 @@ def run_sfm(image_dir, work_dir):
     db = os.path.join(work_dir, 'database.db')
     output_dir = os.path.join(work_dir, 'output')
 
+    os.makedirs(output_dir, exist_ok=True)
+
     img_names = [os.path.basename(p) for p in natsorted(glob.glob(image_dir + '/*.jpeg'))]
 
     reader_options = pycolmap.ImageReaderOptions()
